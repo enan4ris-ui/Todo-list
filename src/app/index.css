@@ -1,0 +1,129 @@
+.hellodiv {
+  color: white;
+}
+.Container {
+  background-color: white;
+  width: 377px;
+  overflow-y: auto;
+  border-radius: 15px;
+}
+body {
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.todo {
+  color: #000000;
+  margin-left: 150px;
+  margin-top: 20px;
+  font-size: 20px;
+}
+.bigtask {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 20px;
+}
+.task {
+  width: 280px;
+  height: 40px;
+  border: solid #e4e4e7;
+  border-radius: 8px;
+  color: #71717a;
+}
+.taskadd {
+  background-color: #3c82f6;
+  color: white;
+  border-radius: 10px;
+  width: 59px;
+  height: 40px;
+}
+.copybig {
+  display: flex;
+  gap: 10px;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+.all {
+  color: black;
+  width: 48px;
+  height: 32px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+.Active {
+  color: black;
+  font-size: 15px;
+  width: 60px;
+  height: 32px;
+  border-radius: 8px;
+}
+.complete {
+  color: black;
+  font-size: 15px;
+  width: 87px;
+  height: 32px;
+  border-radius: 8px;
+}
+.text {
+  color: #6b7280;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+.powerdiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 5px;
+}
+.powertext {
+  color: #6b7280;
+}
+.pinecone {
+  color: #3b73ed;
+}
+.task::placeholder {
+  padding-left: 10px;
+}
+.Create {
+  width: 345px;
+  height: 62px;
+  gap: 10px;
+  display: flex;
+  padding: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ebeef1;
+}
+.Create:hover {
+  background-color: #c2cbcb;
+}
+.taskcheck {
+  width: 20;
+  height: 20;
+  border-radius: 2px;
+  border-width: 1px;
+  accent-color: #029eff;
+  border: 1px solid #ffffff;
+  box-shadow: 0px 0px 0px 2px #5d93ff;
+}
+.taskcheck:hover {
+  text-decoration: line-through;
+}
+.delete {
+  width: 67px;
+  height: 30px;
+  background-color: #fef2f2;
+  color: #ef4444;
+  border-radius: 8px;
+}
+.create-pr {
+  padding-right: 100px;
+}
