@@ -15,7 +15,7 @@ export default function Home() {
   };
 
   const handleAddButton = () => {
-    if (inputValue == 0) return "";
+    if (inputValue.trim() === "") return;
     const uidWithTimestamp = uid.stamp(32);
     setTodos([
       ...todos,
@@ -38,7 +38,7 @@ export default function Home() {
 
   const toggleCheckbox = (id) => {
     const newTodo = todos.map((todo) =>
-      todo.id == id
+      todo.id === id
         ? { ...todo, status: todo.status == "Active" ? "Completed" : "Active" }
         : todo
     );
@@ -51,7 +51,7 @@ export default function Home() {
   console.log("this is todos now", todos);
   console.log("this is state now", state);
 
-  const handleDelete = () => {
+  const handleDelete = (id) => {
     setTodos(todos.filter((todo) => todo.id !== id));
   };
   return (
@@ -110,7 +110,7 @@ export default function Home() {
               onChange={() => toggleCheckbox(todo.id)}
             />
             <p className="create-pr">{todo.todo}</p>
-            <button className="delete" onClick={handleDelete}>
+            <button className="delete" onClick={() => handleDelete(todo.id)}>
               Delete
             </button>
           </div>
